@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/amu-aligarh-resume-template?ref=github)
 
-![AMU Aligarh Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b51-d79b-71c6-8290-7f63c150d651/1796829731264.webp)
+![AMU Aligarh Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b51-d79b-71c6-8290-7f63c150d651/1796829731264.webp)
 
 [Download the sample PDF](amu-aligarh-resume-template.pdf)
 
